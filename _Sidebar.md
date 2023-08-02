@@ -1,1 +1,0 @@
-Wow super nice footer that has everything in place
